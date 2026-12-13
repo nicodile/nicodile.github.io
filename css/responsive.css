@@ -1,0 +1,382 @@
+/* ========================================
+   MARAMA — Responsive Styles
+   ======================================== */
+
+/* ========================================
+   Breakpoints
+   ======================================== */
+/*
+  Mobile:     < 480px
+  Large Mobile: 480px - 767px
+  Tablet:     768px - 1023px
+  Laptop:     1024px - 1439px
+  Desktop:    >= 1440px
+*/
+
+/* ========================================
+   Large Mobile (480px - 767px)
+   ======================================== */
+
+@media (min-width: 480px) and (max-width: 767px) {
+  :root {
+    --container-padding: var(--space-5);
+  }
+  
+  .hero__actions {
+    justify-content: center;
+  }
+  
+  .btn--large {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+/* ========================================
+   Tablet (768px - 1023px)
+   ======================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  :root {
+    --container-padding: var(--space-6);
+  }
+  
+  .section {
+    padding: var(--space-16) 0;
+  }
+  
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .portfolio__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .process__steps::before {
+    left: 15%;
+    right: 15%;
+  }
+}
+
+/* ========================================
+   Laptop (1024px - 1439px)
+   ======================================== */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+  :root {
+    --container-padding: var(--space-8);
+  }
+  
+  .section {
+    padding: var(--space-20) 0;
+  }
+  
+  .services__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .portfolio__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .nav__list {
+    gap: var(--space-8);
+  }
+}
+
+/* ========================================
+   Desktop (>= 1440px)
+   ======================================== */
+
+@media (min-width: 1440px) {
+  :root {
+    --container-padding: var(--space-10);
+  }
+  
+  .section {
+    padding: var(--space-24) 0;
+  }
+}
+
+/* ========================================
+   Mobile Navigation (<= 767px)
+   ======================================== */
+
+@media (max-width: 767px) {
+  .nav__toggle {
+    display: flex;
+    z-index: calc(var(--z-sticky) + 1);
+  }
+  
+  .nav__list {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    max-width: 320px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-8);
+    background-color: var(--color-bg-primary);
+    border-left: 1px solid var(--color-border);
+    transform: translateX(100%);
+    transition: transform var(--transition-normal);
+    padding: var(--space-8);
+  }
+  
+  .nav__list--open {
+    transform: translateX(0);
+  }
+  
+  .nav__link {
+    font-size: var(--font-size-lg);
+  }
+  
+  .nav__cta {
+    margin-left: 0;
+    margin-top: var(--space-4);
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .nav__cta .btn {
+    width: 100%;
+  }
+  
+  /* Body lock when menu open */
+  body.nav-open {
+    overflow: hidden;
+  }
+}
+
+/* ========================================
+   Hero Responsive
+   ======================================== */
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: 100vh;
+  }
+  
+  .hero__title {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .hero__description {
+    font-size: var(--font-size-base);
+  }
+  
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .hero__actions .btn {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero__title {
+    font-size: var(--font-size-4xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero__title {
+    font-size: var(--font-size-5xl);
+  }
+}
+
+/* ========================================
+   Services Responsive
+   ======================================== */
+
+@media (max-width: 767px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .service-card {
+    padding: var(--space-6);
+  }
+}
+
+/* ========================================
+   Portfolio Responsive
+   ======================================== */
+
+@media (max-width: 767px) {
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .portfolio__item {
+    aspect-ratio: 3 / 2;
+  }
+  
+  .portfolio__item--featured {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .portfolio__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .portfolio__item--featured {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .portfolio__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .portfolio__item--featured {
+    grid-column: span 2;
+  }
+}
+
+/* ========================================
+   Contact Responsive
+   ======================================== */
+
+@media (max-width: 767px) {
+  .contact__cta {
+    padding: var(--space-6);
+  }
+}
+
+/* ========================================
+   Footer Responsive
+   ======================================== */
+
+@media (max-width: 767px) {
+  .footer {
+    padding: var(--space-12) 0 var(--space-6);
+  }
+  
+  .footer__grid {
+    gap: var(--space-8);
+  }
+}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .header,
+  .whatsapp-float,
+  .hero__scroll,
+  .hero__actions,
+  .btn,
+  .nav__toggle {
+    display: none !important;
+  }
+  
+  .hero {
+    min-height: auto;
+    padding-top: 0;
+  }
+  
+  .section {
+    padding: var(--space-8) 0;
+    page-break-inside: avoid;
+  }
+  
+  body {
+    background: white;
+    color: black;
+  }
+  
+  a {
+    text-decoration: underline;
+  }
+  
+  .container {
+    max-width: 100%;
+  }
+}
+
+/* ========================================
+   High Contrast Mode
+   ======================================== */
+
+@media (prefers-contrast: high) {
+  :root {
+    --color-border: var(--color-industrial-grey);
+    --color-text-secondary: var(--color-off-white);
+  }
+  
+  .btn--secondary {
+    border-width: 3px;
+  }
+  
+  .service-card {
+    border-width: 2px;
+  }
+}
+
+/* ========================================
+   Large Text / Accessibility
+   ======================================== */
+
+@media (min-resolution: 2dppx) {
+  /* Retina/high-DPI adjustments if needed */
+}
+
+/* For users who prefer larger text */
+@media (prefers-reduced-motion: no-preference) {
+  /* Normal animations */
+}
+
+/* Ensure touch targets are large enough on mobile */
+@media (pointer: coarse) {
+  .nav__link {
+    padding: var(--space-2) 0;
+  }
+  
+  .footer__link {
+    padding: var(--space-1) 0;
+  }
+  
+  .btn {
+    min-height: 48px;
+  }
+  
+  .whatsapp-float__btn {
+    min-width: 48px;
+    min-height: 48px;
+  }
+}
+
+/* ========================================
+   Landscape Mobile
+   ======================================== */
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding: calc(var(--header-height) + var(--space-8)) 0 var(--space-12);
+  }
+  
+  .hero__scroll {
+    display: none;
+  }
+  
+  .section {
+    padding: var(--space-12) 0;
+  }
+  
+  .whatsapp-float {
+    bottom: var(--space-4);
+    right: var(--space-4);
+  }
+}

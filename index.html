@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trabajos de herrería y metal a medida en San Isidro y alrededores. Portones, rejas, estructuras metálicas, escaleras, soldaduras y reparaciones.">
+  <meta name="theme-color" content="#17191B">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MARAMA | Herrería, Soldadura y Trabajos a Medida en San Isidro">
+  <meta property="og:description" content="Fabricación, instalación y reparación de soluciones metálicas para hogares y negocios. Portones, rejas, estructuras, escaleras y soldaduras.">
+  <meta property="og:image" content="assets/imagenes/otros/proyecto_mesas_bacha_armario/proyecto_mesas_bacha_armario_terminado.jpeg">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+  
+  <title>MARAMA | Herrería, Soldadura y Trabajos a Medida en San Isidro</title>
+  
+  <!-- Styles -->
+  <link rel="preload" href="css/variables.css" as="style">
+  <link rel="preload" href="css/style.css" as="style">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+  
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="#" class="logo" aria-label="MARAMA - Inicio">
+        MAR<span class="logo__accent">A</span>MA
+      </a>
+      
+      <nav class="nav" role="navigation" aria-label="Navegación principal">
+        <ul class="nav__list" id="navList">
+          <li><a href="#inicio" class="nav__link">Inicio</a></li>
+          <li><a href="#servicios" class="nav__link">Servicios</a></li>
+          <li><a href="#trabajos" class="nav__link">Trabajos</a></li>
+          <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+          <li><a href="#contacto" class="nav__link">Contacto</a></li>
+        </ul>
+        <a href="https://wa.me/5491140543486?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20MARAMA%20y%20quer%C3%ADa%20consultar%20por%20un%20trabajo%20de%20herrer%C3%ADa.%20%C2%BFLes%20puedo%20enviar%20los%20detalles%20para%20solicitar%20un%20presupuesto%3F" 
+           class="btn btn--primary nav__cta" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Consultar por WhatsApp">
+          Consultar por WhatsApp
+        </a>
+        <button class="nav__toggle" aria-expanded="false" aria-controls="navList" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  
+  <!-- Main Content -->
+  <main id="main" role="main">
+    <!-- Hero Section -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero__image" aria-hidden="true">
+        <img 
+          src="assets/imagenes/otros/proyecto_mesas_bacha_armario/proyecto_mesas_bacha_armario_terminado.jpeg" 
+          alt=""
+          loading="eager"
+          fetchpriority="high"
+        >
+      </div>
+      
+      <div class="hero__content">
+        <p class="hero__eyebrow">HERRERÍA · SOLDADURA · METALURGIA</p>
+        <h1 id="hero-title" class="hero__title">Trabajos en hierro y metal a medida.</h1>
+        <p class="hero__description">Fabricación, instalación y reparación de soluciones metálicas para hogares y negocios.</p>
+        <div class="hero__actions">
+          <a href="https://wa.me/5491140543486?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20MARAMA%20y%20quer%C3%ADa%20consultar%20por%20un%20trabajo%20de%20herrer%C3%ADa.%20%C2%BFLes%20puedo%20enviar%20los%20detalles%20para%20solicitar%20un%20presupuesto%3F" 
+             class="btn btn--primary btn--large" 
+             target="_blank" 
+             rel="noopener noreferrer">
+            Solicitar presupuesto
+          </a>
+          <a href="#trabajos" class="btn btn--secondary btn--large">Ver trabajos</a>
+        </div>
+      </div>
+      
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Explorar</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="servicios" class="section" aria-labelledby="servicios-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Qué hacemos</p>
+          <h2 id="servicios-title" class="section__title">Nuestros servicios</h2>
+          <p class="section__description">Cuatro categorías que cubren tus necesidades en metal, desde el diseño hasta la instalación final.</p>
+        </header>
+        
+        <div class="services__grid">
+          <!-- Service 1: Portones, rejas y cerramientos -->
+          <article class="service-card">
+            <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M3 9h18M9 3v18"/>
+            </svg>
+            <h3 class="service-card__title">Portones, rejas y cerramientos</h3>
+            <p class="service-card__description">Diseño, fabricación e instalación de portones corredizos, batientes, rejas de seguridad y cerramientos perimetrales para viviendas y comercios.</p>
+          </article>
+          
+          <!-- Service 2: Estructuras metálicas -->
+          <article class="service-card">
+            <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M6 21V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12"/>
+              <path d="M4 13h16M4 17h16"/>
+            </svg>
+            <h3 class="service-card__title">Estructuras metálicas</h3>
+            <p class="service-card__description">Estructuras para galpones, mezzaninas, cocheras, pérgolas y soportes industriales. Cálculo, fabricación y montaje.</p>
+          </article>
+          
+          <!-- Service 3: Escaleras y barandas -->
+          <article class="service-card">
+            <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M3 21h18M3 15h18M3 9h18M3 3h18"/>
+              <path d="M21 3v18"/>
+            </svg>
+            <h3 class="service-card__title">Escaleras y barandas</h3>
+            <p class="service-card__description">Escaleras rectas, caracol, con descanso; barandas de caño, tubo, cable o vidrio. Terminaciones pintadas o acero inoxidable.</p>
+          </article>
+          
+          <!-- Service 4: Soldaduras, reparaciones y trabajos personalizados -->
+          <article class="service-card">
+            <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v20M17 5H7"/>
+              <path d="M7 5l5 5 5-5"/>
+              <path d="M7 19l5-5 5 5"/>
+            </svg>
+            <h3 class="service-card__title">Soldaduras, reparaciones y trabajos personalizados</h3>
+            <p class="service-card__description">Soldadura MIG, TIG y electrodo. Reparaciones de portones, barandas, estructuras. Piezas a medida según plano o necesidad.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Portfolio / Trabajos Section -->
+    <section id="trabajos" class="section section--alt" aria-labelledby="trabajos-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Portfolio</p>
+          <h2 id="trabajos-title" class="section__title">Trabajos realizados</h3>
+          <p class="section__description">Una selección de proyectos reales. Cada imagen refleja la calidad y el detalle que ponemos en cada trabajo.</p>
+        </header>
+        
+        <div class="portfolio__grid" role="list" aria-label="Galería de trabajos realizados">
+          <!-- Item 1: Hero project (featured) -->
+          <article class="portfolio__item portfolio__item--featured" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/otros/proyecto_mesas_bacha_armario/proyecto_mesas_bacha_armario_terminado.jpeg" 
+              alt="Mesas, bacha y armario metálico terminados - trabajo completo de herrería a medida"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Trabajos personalizados</span>
+              <h3 class="portfolio__title">Mesas, bacha y armario integrado</h3>
+            </div>
+          </article>
+          
+          <!-- Item 2: Portón pequeña -->
+          <article class="portfolio__item" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/portones/puerta-reja-pequena-para-personas.jpeg" 
+              alt="Puerta reja pequeña para acceso de personas"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Portones y rejas</span>
+              <h3 class="portfolio__title">Puerta reja peatonal</h3>
+            </div>
+          </article>
+          
+          <!-- Item 3: Rejilla medidor -->
+          <article class="portfolio__item" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/portones/puerta_rejilla_medidor_de_gas.png" 
+              alt="Rejilla para medidor de gas"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Portones y rejas</span>
+              <h3 class="portfolio__title">Rejilla medidor de gas</h3>
+            </div>
+          </article>
+          
+          <!-- Item 4: Escalera -->
+          <article class="portfolio__item" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/escaleras/escalera_metal_y_madera.jpeg" 
+              alt="Escalera metálica con peldaños de madera"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Escaleras y barandas</span>
+              <h3 class="portfolio__title">Escalera metal y madera</h3>
+            </div>
+          </article>
+          
+          <!-- Item 5: Proceso armario -->
+          <article class="portfolio__item" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/otros/proyecto_mesas_bacha_armario/proceso_armario.jpeg" 
+              alt="Proceso de fabricación de armario metálico"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Proceso de trabajo</span>
+              <h3 class="portfolio__title">Fabricación armario</h3>
+            </div>
+          </article>
+          
+          <!-- Item 6: Proceso bacha mesas -->
+          <article class="portfolio__item" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/otros/proyecto_mesas_bacha_armario/proceso_bacha_mesas.jpeg" 
+              alt="Proceso de soldadura de bacha y mesas"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Proceso de trabajo</span>
+              <h3 class="portfolio__title">Soldadura bacha y mesas</h3>
+            </div>
+          </article>
+          
+          <!-- Item 7: Terminado 2 -->
+          <article class="portfolio__item" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/otros/proyecto_mesas_bacha_armario/proyecto_mesas_bacha_armario_terminado2.jpeg" 
+              alt="Vista alternativa del trabajo terminado de mesas, bacha y armario"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Trabajos personalizados</span>
+              <h3 class="portfolio__title">Detalle terminado</h3>
+            </div>
+          </article>
+          
+          <!-- Item 8: Soldando 1 -->
+          <article class="portfolio__item" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/otros/proyecto_mesas_bacha_armario/trabajando_soldando.jpeg" 
+              alt="Trabajo de soldadura en taller"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Proceso de trabajo</span>
+              <h3 class="portfolio__title">Soldadura en taller</h3>
+            </div>
+          </article>
+          
+          <!-- Item 9: Soldando 2 -->
+          <article class="portfolio__item" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/otros/proyecto_mesas_bacha_armario/trabajando_soldando2.jpeg" 
+              alt="Otra vista del trabajo de soldadura"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Proceso de trabajo</span>
+              <h3 class="portfolio__title">Detalle de soldadura</h3>
+            </div>
+          </article>
+          
+          <!-- Item 10: Proceso bacha mesas 2 -->
+          <article class="portfolio__item" role="listitem">
+            <img 
+              class="portfolio__image" 
+              src="assets/imagenes/otros/proyecto_mesas_bacha_armario/proceso_bacha_mesas2.jpeg" 
+              alt="Proceso avanzado de bacha y mesas"
+              loading="lazy"
+            >
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Proceso de trabajo</span>
+              <h3 class="portfolio__title">Montaje bacha y mesas</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    
+    <!-- About / Nosotros Section -->
+    <section id="nosotros" class="section" aria-labelledby="nosotros-title">
+      <div class="container">
+        <div class="about__content">
+          <div class="about__text">
+            <header class="section__header" style="text-align: left; margin-bottom: var(--space-8);">
+              <p class="section__eyebrow">Quiénes somos</p>
+              <h2 id="nosotros-title" class="about__title section__title">MARAMA</h2>
+            </header>
+            <p class="about__description">MARAMA nace de la unión de Mailén, Ramiro y Mateo. Somos un taller de herrería y metalurgia dedicado a la fabricación, instalación y reparación de estructuras metálicas para hogares y negocios en San Isidro y alrededores.</p>
+            <p class="about__description">Trabajamos con hierro, acero al carbono y acero inoxidable. Cada proyecto —desde una reja hasta una estructura completa— recibe la misma atención al detalle y la misma exigencia de calidad.</p>
+            
+            <div class="about__features">
+              <div class="about__feature">
+                <svg class="about__feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                <span class="about__feature-text">Materiales de primera y terminaciones prolijas</span>
+              </div>
+              <div class="about__feature">
+                <svg class="about__feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                <span class="about__feature-text">Asesoramos en el diseño y la mejor solución técnica</span>
+              </div>
+              <div class="about__feature">
+                <svg class="about__feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                <span class="about__feature-text">Compromiso con los plazos acordados</span>
+              </div>
+              <div class="about__feature">
+                <svg class="about__feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                <span class="about__feature-text">Atendemos San Isidro y zonas aledañas</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about__image">
+            <img 
+              src="assets/imagenes/otros/proyecto_mesas_bacha_armario/trabajando_soldando.jpeg" 
+              alt="Trabajando en el taller - soldando estructura metálica"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Process / How to request quote Section -->
+    <section id="presupuesto" class="section section--alt" aria-labelledby="presupuesto-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Cómo trabajamos</p>
+          <h2 id="presupuesto-title" class="section__title">Pedí tu presupuesto en 4 pasos</h2>
+          <p class="section__description">Un proceso simple y transparente para que sepas qué esperar desde el primer contacto.</p>
+        </header>
+        
+        <div class="process__steps" role="list" aria-label="Pasos para solicitar presupuesto">
+          <article class="process__step" role="listitem">
+            <div class="process__number" aria-hidden="true">01</div>
+            <h3 class="process__title">Contactanos por WhatsApp</h3>
+            <p class="process__description">Escribinos, contanos qué necesitás y compartí fotos o medidas si las tenés.</p>
+          </article>
+          
+          <article class="process__step" role="listitem">
+            <div class="process__number" aria-hidden="true">02</div>
+            <h3 class="process__title">Analizamos tu proyecto</h3>
+            <p class="process__description">Evaluamos la complejidad, materiales y definimos si se necesita una visita técnica.</p>
+          </article>
+          
+          <article class="process__step" role="listitem">
+            <div class="process__number" aria-hidden="true">03</div>
+            <h3 class="process__title">Coordinamos los detalles</h3>
+            <p class="process__description">Acordamos materiales, terminaciones, tiempos y forma de pago.</p>
+          </article>
+          
+          <article class="process__step" role="listitem">
+            <div class="process__number" aria-hidden="true">04</div>
+            <h3 class="process__title">Recibís tu presupuesto</h3>
+            <p class="process__description">Te enviamos el detalle por escrito. Si está todo bien, agendamos la fabricación.</p>
+          </article>
+        </div>
+        
+        <div style="text-align: center; margin-top: var(--space-12);">
+          <a href="https://wa.me/5491140543486?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20MARAMA%20y%20quer%C3%ADa%20consultar%20por%20un%20trabajo%20de%20herrer%C3%ADa.%20%C2%BFLes%20puedo%20enviar%20los%20detalles%20para%20solicitar%20un%20presupuesto%3F" 
+             class="btn btn--primary btn--large" 
+             target="_blank" 
+             rel="noopener noreferrer">
+            Empezar ahora por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contacto" class="section contact" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="contact__content">
+          <div class="contact__info">
+            <header class="section__header" style="text-align: left; margin-bottom: var(--space-8);">
+              <p class="section__eyebrow">Contacto</p>
+              <h2 id="contacto-title" class="contact__title section__title">Hablemos de tu proyecto</h2>
+            </header>
+            <p class="contact__description">La forma más rápida es por WhatsApp. También podés dejarnos tu consulta y te respondemos a la brevedad.</p>
+            
+            <div class="contact__details">
+              <div class="contact__item">
+                <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <div>
+                  <p class="contact__label">WhatsApp</p>
+                  <a href="https://wa.me/5491140543486?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20MARAMA%20y%20quer%C3%ADa%20consultar%20por%20un%20trabajo%20de%20herrer%C3%ADa.%20%C2%BFLes%20puedo%20enviar%20los%20detalles%20para%20solicitar%20un%20presupuesto%3F" 
+                     class="contact__value" 
+                     target="_blank" 
+                     rel="noopener noreferrer">
+                    +54 9 11 4054-3486
+                  </a>
+                </div>
+              </div>
+              
+              <div class="contact__item">
+                <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <div>
+                  <p class="contact__label">Zona de servicio</p>
+                  <p class="contact__value">San Isidro y alrededores, Buenos Aires</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="contact__cta">
+            <h3 class="contact__cta-title">¿Tenés un proyecto en mente?</h3>
+            <p class="cta__description">Mandanos un mensaje con fotos, medidas o una descripción breve. Te respondemos para coordinar.</p>
+            <a href="https://wa.me/5491140543486?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20MARAMA%20y%20quer%C3%ADa%20consultar%20por%20un%20trabajo%20de%20herrer%C3%ADa.%20%C2%BFLes%20puedo%20enviar%20los%20detalles%20para%20solicitar%20un%20presupuesto%3F" 
+               class="btn btn--primary btn--large btn--full" 
+               target="_blank" 
+               rel="noopener noreferrer">
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo logo" aria-label="MARAMA - Inicio">
+            MAR<span class="logo__accent">A</span>MA
+          </a>
+          <p class="footer__tagline">Herrería, soldadura y trabajos en metal a medida. Fabricación, instalación y reparación para hogares y negocios en San Isidro y alrededores.</p>
+        </div>
+        
+        <nav class="footer__nav" aria-label="Servicios">
+          <h3 class="footer__title">Servicios</h3>
+          <ul class="footer__list">
+            <li><a href="#servicios" class="footer__link">Portones, rejas y cerramientos</a></li>
+            <li><a href="#servicios" class="footer__link">Estructuras metálicas</a></li>
+            <li><a href="#servicios" class="footer__link">Escaleras y barandas</a></li>
+            <li><a href="#servicios" class="footer__link">Soldaduras y reparaciones</a></li>
+            <li><a href="#servicios" class="footer__link">Trabajos personalizados</a></li>
+          </ul>
+        </nav>
+        
+        <nav class="footer__nav" aria-label="Enlaces rápidos">
+          <h3 class="footer__title">Enlaces</h3>
+          <ul class="footer__list">
+            <li><a href="#inicio" class="footer__link">Inicio</a></li>
+            <li><a href="#trabajos" class="footer__link">Ver trabajos</a></li>
+            <li><a href="#nosotros" class="footer__link">Nosotros</a></li>
+            <li><a href="#presupuesto" class="footer__link">Cómo pedir presupuesto</a></li>
+            <li><a href="#contacto" class="footer__link">Contacto</a></li>
+          </ul>
+        </nav>
+        
+        <div class="footer__contact">
+          <h3 class="footer__title">Contacto</h3>
+          <ul class="footer__list">
+            <li>
+              <a href="https://wa.me/5491140543486?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20MARAMA%20y%20quer%C3%ADa%20consultar%20por%20un%20trabajo%20de%20herrer%C3%ADa.%20%C2%BFLes%20puedo%20enviar%20los%20detalles%20para%20solicitar%20un%20presupuesto%3F" 
+                 class="footer__link" 
+                 target="_blank" 
+                 rel="noopener noreferrer">
+                WhatsApp: +54 9 11 4054-3486
+              </a>
+            </li>
+            <li><span class="footer__link" style="color: var(--color-text-secondary); cursor: default;">San Isidro y alrededores</span></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; <span id="year"></span> MARAMA. Todos los derechos reservados.</p>
+        <div class="footer__social" aria-label="Redes sociales">
+          <!-- Social links placeholder - add when available -->
+          <!-- <a href="#" class="footer__social-link" aria-label="Instagram"><svg>...</svg></a> -->
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- WhatsApp Float Button -->
+  <div class="whatsapp-float" aria-hidden="true">
+    <a href="https://wa.me/5491140543486?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20MARAMA%20y%20quer%C3%ADa%20consultar%20por%20un%20trabajo%20de%20herrer%C3%ADa.%20%C2%BFLes%20puedo%20enviar%20los%20detalles%20para%20solicitar%20un%20presupuesto%3F" 
+       class="whatsapp-float__btn" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+    </a>
+  </div>
+  
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagen" hidden>
+    <button class="lightbox__close" aria-label="Cerrar visualizador">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" aria-label="Imagen anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--next" aria-label="Imagen siguiente">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </button>
+    <div class="lightbox__content">
+      <img class="lightbox__image" src="" alt="">
+    </div>
+    <p class="lightbox__caption" id="lightboxCaption"></p>
+  </div>
+  
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

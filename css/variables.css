@@ -1,0 +1,117 @@
+/* ========================================
+   MARAMA — Design Tokens (CSS Variables)
+   ======================================== */
+
+:root {
+  /* ---- Color Palette ---- */
+  /* Industrial, dark, elegant */
+
+  --color-charcoal: #17191B;      /* Primary dark background */
+  --color-dark-surface: #222629;  /* Cards, alternate sections */
+  --color-industrial-grey: #777777; /* Secondary text, borders */
+  --color-copper: #D58A36;        /* Accent, primary CTA */
+  --color-copper-hover: #E09B4A;  /* Hover state for copper */
+  --color-off-white: #F5F5F3;     /* Light sections, readable text */
+  --color-white: #FFFFFF;         /* Pure white for contrast */
+
+  /* Semantic color aliases */
+  --color-bg-primary: var(--color-charcoal);
+  --color-bg-secondary: var(--color-dark-surface);
+  --color-bg-light: var(--color-off-white);
+  --color-text-primary: var(--color-off-white);
+  --color-text-secondary: var(--color-industrial-grey);
+  --color-text-on-light: var(--color-charcoal);
+  --color-accent: var(--color-copper);
+  --color-accent-hover: var(--color-copper-hover);
+  --color-border: rgba(119, 119, 119, 0.3);
+  --color-border-light: rgba(119, 119, 119, 0.15);
+
+  /* ---- Typography ---- */
+  --font-heading: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 2rem;      /* 32px */
+  --font-size-4xl: 2.5rem;    /* 40px */
+  --font-size-5xl: 3.5rem;    /* 56px */
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.1;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.65;
+
+  /* ---- Spacing Scale ---- */
+  --space-0: 0;
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* ---- Border Radius ---- */
+  --radius-none: 0;
+  --radius-sm: 0.25rem;   /* 4px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 0.75rem;   /* 12px */
+  --radius-xl: 1rem;      /* 16px */
+  --radius-full: 9999px;
+
+  /* ---- Shadows ---- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.15);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.25);
+  --shadow-glow: 0 0 30px rgba(213, 138, 54, 0.15);
+
+  /* ---- Transitions ---- */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* ---- Layout ---- */
+  --container-max: 1200px;
+  --container-padding: var(--space-6);
+  --header-height: 72px;
+
+  /* ---- Z-Index ---- */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}
+
+/* ---- Reduced Motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+    --transition-normal: 0ms;
+    --transition-slow: 0ms;
+  }
+}
+
+/* ---- Focus Visible ---- */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ---- Selection ---- */
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-charcoal);
+}
