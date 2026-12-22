@@ -94,6 +94,7 @@ All sections exist and navigation works; styling implemented with design system.
 - ✅ Focus visible styles present
 - ✅ Reduced motion respected
 - ✅ Print styles included
+- ✅ WhatsApp float: pulse moved to circular `.whatsapp-float__btn`, keyframes gated by `prefers-reduced-motion: no-preference`, `aria-hidden` removed from wrapper
 
 ### Known Blockers / Missing Owner Input
 1. **Logo** — file or confirmation for text-only wordmark

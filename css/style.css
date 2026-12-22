@@ -891,7 +891,6 @@ p {
   bottom: var(--space-6);
   right: var(--space-6);
   z-index: var(--z-sticky);
-  animation: pulse 2s infinite;
 }
 
 .whatsapp-float__btn {
@@ -904,6 +903,7 @@ p {
   justify-content: center;
   box-shadow: var(--shadow-lg);
   transition: all var(--transition-normal);
+  animation: pulse 2s infinite;
 }
 
 .whatsapp-float__btn:hover,
@@ -918,10 +918,12 @@ p {
   stroke: white;
 }
 
-@keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
-  70% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+    70% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+  }
 }
 
 @media (max-width: 480px) {
