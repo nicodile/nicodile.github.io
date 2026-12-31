@@ -24,26 +24,17 @@ Then open http://localhost:8000
 ## Project Structure
 
 ```
-marama-website/
-├── index.html
-├── css/
-│   ├── reset.css
-│   ├── variables.css
-│   ├── style.css
-│   └── responsive.css
-├── js/
-│   └── main.js
-├── assets/
-│   ├── images/
-│   │   ├── logo/
-│   │   ├── projects/
-│   │   └── general/
-│   └── icons/
-├── README.md
-├── PLAN.md
-├── AGENTS.md
-├── IMPLEMENTATION_STATUS.md
-└── .gitignore
+index.html
+css/        variables.css (tokens), reset.css, style.css
+js/main.js  menú, visor de fotos, pedido con dibujo, botón flotante
+assets/
+  imagenes/ fotos originales (no modificar)
+  web/      copias WebP que usa la página
+  marca/    logo e ícono en SVG
+  fuentes/  Archivo (licencia OFL)
+MARCA.md    guía de marca
+PRODUCT.md  datos confirmados del negocio
+DESIGN.md   resumen del sistema visual
 ```
 
 ## Development

@@ -1,117 +1,31 @@
 # Implementation Status
 
-## Current Phase: Phase 2 — Design System and Page Skeleton ✅ COMPLETE
+## Fase actual: rediseño completo hecho (fases 2 a 4). Falta aprobación del dueño.
 
-### Checkpoint
-All sections exist and navigation works; styling implemented with design system.
+### Hecho
+- Sitio rediseñado entero: `index.html`, `css/`, `js/main.js`. Reemplaza la paleta y las tipografías sugeridas en PLAN.md §3.
+- Marca: `MARCA.md`, logo e ícono en `assets/marca/`.
+- "Marcá lo que necesitás": elige pieza y medidas, dibuja y arma el mensaje de WhatsApp. No calcula precios.
+- Fotos optimizadas en `assets/web/`; originales intactas. Tipografía local, sin pedidos externos.
+- `css/responsive.css` eliminado: las reglas viven junto a cada componente.
 
-### Completed
-- ✅ Repository inspected (only AGENTS.md and PLAN.md existed)
-- ✅ Git initialized
-- ✅ README.md created
-- ✅ IMPLEMENTATION_STATUS.md created
-- ✅ Project folder structure created (Spanish naming convention)
-- ✅ Problematic filenames fixed (accents, spaces, wrong folder)
-- ✅ WhatsApp number obtained: +54 9 11 4054-3486
-- ✅ Photographs collected and organized by category
-- ✅ Image dimensions documented
-- ✅ Hero image selected: `proyecto_mesas_bacha_armario_terminado.jpeg` (1280×960)
-- ✅ Asset inventory documented
-- ✅ **CSS Variables** — colors, spacing, typography, radii, shadows, transitions
-- ✅ **CSS Reset** — normalize, box-sizing, accessibility utilities
-- ✅ **Main Styles** — typography, buttons, header/nav, hero, services, portfolio, about, process, contact, footer, lightbox, WhatsApp float
-- ✅ **Responsive Styles** — mobile-first breakpoints (480, 768, 1024, 1440), mobile nav, landscape mobile, print, high contrast
-- ✅ **Semantic HTML** — header, nav, main, sections, footer with proper ARIA
-- ✅ **Anchor Navigation** — smooth scroll, active link highlighting
-- ✅ **MARAMA Wordmark** — text-based, editable, with copper accent
-- ✅ **JavaScript** — mobile menu, lightbox gallery, scroll effects, intersection observer animations, keyboard navigation
+- Segunda vuelta, por pedido del dueño del proyecto: colores nuevos (hollín, acero, brasa), letra de plantilla, texturas, máscara, cordón que se suelda y óxido para amolar.
+- Pedido centrado en la charla: "Contanos la idea" va antes que las medidas y se pide una vez si queda vacío. Las medidas solo se mandan si se tocaron.
 
-### Files Created/Modified
+### Textos quitados por no estar confirmados
+MIG/TIG/electrodo, acero inoxidable, vidrio, escalera caracol, "materiales de primera", cumplimiento de plazos, forma de pago, presupuesto por escrito.
 
-#### CSS
-- `css/variables.css` — Design tokens (colors, typography, spacing, radii, shadows, transitions)
-- `css/reset.css` — CSS reset/normalize + accessibility utilities
-- `css/style.css` — Main component styles (imports variables + reset)
-- `css/responsive.css` — Mobile-first responsive breakpoints
+### Controles (2026-12-30)
+- Sin desborde horizontal a 320, 360, 390, 768, 900, 1024 y 1440 px.
+- Mensaje de WhatsApp correcto para las 7 piezas; límites y campos vacíos probados.
+- Menú (Escape), visor y foco probados. Sin errores de consola, imágenes o anclas rotas.
+- Pendiente: teléfono real, lector de pantalla y envío real por WhatsApp.
 
-#### HTML
-- `index.html` — Complete single-page structure:
-  - Header with logo, navigation, WhatsApp CTA
-  - Hero section with background image, headline, dual CTAs
-  - Services (4 cards with icons)
-  - Portfolio/Gallery (10 images, featured item, lightbox-ready)
-  - About/Nosotros (text + image, feature list)
-  - Process/Presupuesto (4 steps with connecting line)
-  - Contact (WhatsApp, zone, CTA card)
-  - Footer (brand, services, links, contact, copyright)
-  - WhatsApp float button
-  - Lightbox modal
+### Falta del dueño
+1. Aprobar textos, logo y fotos (se ve a una persona trabajando y una casa).
+2. Confirmar qué servicios quitados se ofrecen de verdad.
+3. Fotos de portones y estructuras; repetir la de la reja (es una captura chica).
+4. Dominio (después: URL completa en `og:image` y canonical), redes, email.
 
-#### JavaScript
-- `js/main.js` — All interactions:
-  - Mobile navigation toggle (accessible)
-  - Smooth scroll for anchor links
-  - Lightbox gallery (keyboard, swipe, focus trap)
-  - Header scroll effect
-  - Scroll animations (IntersectionObserver)
-  - Active nav link highlighting
-  - Lazy loading fallback
-
-### Asset Inventory (unchanged)
-
-| Category | Count | Status |
-|----------|-------|--------|
-| portones | 2 | ✅ |
-| escaleras | 1 | ✅ |
-| otros/proyecto_mesas_bacha_armario | 8 | ✅ |
-| rejas | 0 | ⚠️ Gap |
-| estructuras | 0 | ⚠️ Gap |
-| logo | 0 | ⚠️ Gap (using text wordmark) |
-| videos/trabajos | 3 | ✅ |
-
-### Content Gaps & Placeholders (unchanged)
-
-| Item | Status | Placeholder |
-|------|--------|-------------|
-| Logo | ❌ Missing | Text-only "MARAMA" wordmark |
-| Rejas photos | ❌ Missing | Category hidden in services |
-| Estructuras photos | ❌ Missing | Category hidden in services |
-| Social media | ❓ Unknown | Footer social section empty |
-| Email | ❓ Unknown | Omitted |
-| Workshop address | ❓ Unknown | "San Isidro y alrededores" only |
-| Approved copy | ❌ Missing | PLAN.md draft copy used |
-
-### Checks Run
-- ✅ File structure matches PLAN.md §5.2
-- ✅ All CSS files import correctly
-- ✅ HTML validates semantic structure
-- ✅ JavaScript modules load without errors
-- ✅ WhatsApp links use correct format (5491140543486)
-- ✅ Hero image loads with `fetchpriority="high"`
-- ✅ Portfolio images use `loading="lazy"`
-- ✅ Mobile nav keyboard accessible (Escape, Tab trap)
-- ✅ Lightbox keyboard accessible (arrows, Escape, Tab trap)
-- ✅ Focus visible styles present
-- ✅ Reduced motion respected
-- ✅ Print styles included
-- ✅ WhatsApp float: pulse moved to circular `.whatsapp-float__btn`, keyframes gated by `prefers-reduced-motion: no-preference`, `aria-hidden` removed from wrapper
-
-### Known Blockers / Missing Owner Input
-1. **Logo** — file or confirmation for text-only wordmark
-2. **Social media / email / address** — any to display?
-3. **Approved copy** — tagline, about text, quote process wording
-4. **Domain name** — if purchasing
-5. **Photos for rejas/estructuras** — categories empty
-
-### Next Task
-**Phase 3 — Visual Implementation & Polish**
-- Replace placeholder copy with owner-approved text
-- Add logo file when available
-- Optimize images (WebP/AVIF, resize, compress)
-- Fine-tune spacing, typography, color balance
-- Test on real devices at all breakpoints
-- Verify lightbox with actual portfolio images
-
----
-
-*Status updated: 2026-12-13*
+### Próxima tarea
+Revisar el sitio con el dueño y corregir los textos.
