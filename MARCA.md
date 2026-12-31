@@ -1,7 +1,7 @@
 # MARAMA: guía de marca
 
 ## 1. La idea
-**La chapa marcada con tiza.** Antes de cortar, el herrero marca el metal con tiza: una línea, una medida, una letra. En la foto de portada se ve una de esas marcas. La marca sale de ahí: hollín, chapa amolada, tiza, óxido y metal caliente.
+**La chapa marcada con tiza.** Antes de cortar, el herrero marca el metal con tiza: una línea, una medida, una letra. En la foto de portada se ve una de esas marcas. La marca sale de ahí: hollín, chapa, tiza, óxido y metal caliente.
 
 **Frase principal:** Hierro hecho a tu medida.
 **Frase corta:** Herrería a medida. San Isidro y alrededores.
@@ -30,14 +30,14 @@ La base es el taller: hollín, acero y metal caliente. El color fuerte aparece d
 | Color | Código | De dónde sale | Para qué |
 |---|---|---|---|
 | **Hollín** | `#161514` | El negro que queda en el piso y en las manos | Fondo principal y texto sobre claro |
-| **Chapa oscura** | `#2A2A29` | La chapa sin pintar | Donde se marca con tiza: el pedido |
-| **Acero** | `#A9ACAA` | La chapa recién amolada | Fondo claro para leer |
+| **Chapa oscura** | `#232221` | La chapa sin pintar | Donde se marca con tiza: el pedido |
+| **Acero** | `#C8CBCA` | La chapa recién amolada | Fondo claro para leer |
 | **Tiza** | `#F4F1EA` | La marca sobre el metal | Texto y dibujos sobre oscuro |
 | **Brasa** | `#FF6B1A` | El hierro al rojo y el compresor del taller | Botones, medidas y un bloque entero |
 
 De apoyo: Hollín claro `#262422`, Línea `#56514C`, Tiza suave `#BDB7AE`, Brasa clara `#FF8F45`, Arco `#C9BCFF` (solo en el brillo de la soldadura).
 
-**Texturas** (`assets/web/`): `chapa-oscura`, `chapa-clara` y `oxido`. Las rayas curvas imitan las pasadas de amoladora. Son dibujos generados, no fotos de trabajos.
+**Fondos lisos.** Sin rayas ni texturas detrás del texto. La única textura es `assets/web/oxido.webp`, que está para sacarla. El detalle de taller va en los objetos: bulones, cordón y cuadrícula de medir detrás del dibujo.
 
 **Reglas**
 - La Brasa es calor: va donde hay que tocar, medir o mirar. Un solo bloque entero por pieza.
@@ -51,12 +51,12 @@ De apoyo: Hollín claro `#262422`, Línea `#56514C`, Tiza suave `#BDB7AE`, Brasa
 |---|---|
 | Tiza sobre Hollín | 16,2 |
 | Tiza suave sobre Hollín | 9,2 |
-| Tiza sobre Chapa oscura | 12,7 |
-| Hollín sobre Acero | 8,0 |
+| Tiza sobre Chapa oscura | 14,1 |
+| Hollín sobre Acero | 11,2 |
 | Hollín sobre Brasa | 6,4 |
-| Brasa sobre Chapa oscura | 5,0 |
+| Brasa sobre Chapa oscura | 5,6 |
 
-Evitar: Tiza sobre Brasa (2,5) y Brasa sobre Acero (1,2). No se leen bien.
+Evitar: Tiza sobre Brasa (2,5) y Brasa sobre Acero (1,7). No se leen bien.
 
 ## 4. Tipografía
 Dos familias gratuitas de Omnibus-Type, una fundidora argentina.

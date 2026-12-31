@@ -18,14 +18,13 @@
   --hollin: #161514;
   --hollin-claro: #262422;
   --hollin-linea: #56514c;
-  --acero: #a9acaa;
+  --chapa: #232221;
+  --acero: #c8cbca;
   --tiza: #f4f1ea;
   --tiza-suave: #bdb7ae;
   --brasa: #ff6b1a;
   --brasa-clara: #ff8f45;
   --arco: #c9bcff;
-  --chapa-oscura: #2a2a29 url("../assets/web/chapa-oscura.webp") center / cover;
-  --chapa-clara: #a9acaa url("../assets/web/chapa-clara.webp") center / cover;
 
   /* Tipografía */
   --fuente: "Archivo", "Segoe UI", system-ui, sans-serif;

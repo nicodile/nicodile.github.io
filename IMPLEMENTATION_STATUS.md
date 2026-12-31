@@ -9,7 +9,7 @@
 - Fotos optimizadas en `assets/web/`; originales intactas. Tipografía local, sin pedidos externos.
 - `css/responsive.css` eliminado: las reglas viven junto a cada componente.
 
-- Segunda vuelta, por pedido del dueño del proyecto: colores nuevos (hollín, acero, brasa), letra de plantilla, texturas, máscara, cordón que se suelda y óxido para amolar.
+- Segunda vuelta, por pedido del dueño del proyecto: colores nuevos (hollín, acero, brasa), letra de plantilla, fondos lisos, máscara, cordón que se suelda y óxido para amolar.
 - Pedido centrado en la charla: "Contanos la idea" va antes que las medidas y se pide una vez si queda vacío. Las medidas solo se mandan si se tocaron.
 
 ### Textos quitados por no estar confirmados

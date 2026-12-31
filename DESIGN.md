@@ -1,12 +1,12 @@
 ---
 name: MARAMA
-description: Taller de soldador. Hollín, chapa amolada, tiza, óxido y brasa.
+description: Taller de soldador. Hollín, chapa, tiza, óxido y brasa.
 colors:
   hollin: "#161514"
   hollin-claro: "#262422"
   hollin-linea: "#56514c"
-  chapa-oscura: "#2a2a29"
-  acero: "#a9acaa"
+  chapa-oscura: "#232221"
+  acero: "#c8cbca"
   tiza: "#f4f1ea"
   tiza-suave: "#bdb7ae"
   brasa: "#ff6b1a"
@@ -22,6 +22,7 @@ rounded:
 # Sistema visual
 La guía completa está en [MARCA.md](MARCA.md) y los valores en `css/variables.css`.
 
+- Fondos lisos, sin texturas detrás del texto.
 - Secciones como chapas de distinto material, unidas por un cordón de soldadura.
 - Brasa para actuar, medir y un solo bloque entero. Esquinas rectas. Sin tarjetas ni etiquetas sobre los títulos.
 - Curiosidades: máscara, cordón, amoladora y dibujo a tiza. Con `prefers-reduced-motion` no hay chispas ni animación, y todo sigue funcionando.

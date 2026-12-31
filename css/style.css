@@ -183,7 +183,7 @@ section, .contacto { position: relative; padding: var(--seccion) var(--margen); 
 }
 
 /* ========== Servicios ========== */
-.servicios { background: var(--chapa-clara); color: var(--hollin); --foco: var(--hollin); }
+.servicios { background: var(--acero); color: var(--hollin); --foco: var(--hollin); }
 .pasos { background: var(--brasa); color: var(--hollin); --foco: var(--hollin); }
 .servicios ul { margin-top: clamp(2rem, 4vw, 3.5rem); border-bottom: 2px solid var(--hollin); }
 .servicio { display: grid; gap: 0.5rem 2.5rem; padding: 1.5rem 0; border-top: 2px solid var(--hollin); }
@@ -195,7 +195,7 @@ section, .contacto { position: relative; padding: var(--seccion) var(--margen); 
 }
 
 /* ========== Pedido ========== */
-.pedido { background: var(--chapa-oscura); display: grid; gap: 2.5rem clamp(2rem, 6vw, 6rem); }
+.pedido { background: var(--chapa); display: grid; gap: 2.5rem clamp(2rem, 6vw, 6rem); }
 html:not(.js) .pedido { display: none; }
 .pedido__intro p { margin-top: 1.25rem; font-size: var(--t-guia); }
 .pedido__form { display: grid; gap: 2rem; align-content: start; }
@@ -244,7 +244,11 @@ html:not(.js) .pedido { display: none; }
 .aclaracion { margin-top: -1rem; font-size: var(--t-chico); }
 
 .pizarra { align-self: center; }
-.pizarra svg { width: 100%; overflow: visible; }
+.pizarra svg {
+  width: 100%;
+  background: linear-gradient(rgb(244 241 234 / 0.07) 1px, transparent 1px) 0 0 / 100% 1.5rem,
+    linear-gradient(90deg, rgb(244 241 234 / 0.07) 1px, transparent 1px) 0 0 / 1.5rem 100%, var(--hollin);
+}
 .pizarra path { fill: none; stroke: var(--tiza); }
 .pizarra .grueso { stroke-width: 9; stroke-linejoin: miter; stroke-linecap: square; }
 .pizarra .fino { stroke-width: 3.5; }
@@ -310,7 +314,11 @@ html:not(.js) .pedido { display: none; }
   position: relative; overflow: hidden;
   display: grid; place-items: center;
   height: clamp(9rem, 26vw, 23rem); margin: clamp(1.75rem, 4vw, 3rem) 0 1rem;
-  background: var(--chapa-clara); color: var(--hollin); --foco: var(--hollin);
+  /* Placa lisa, abulonada en las cuatro esquinas */
+  --bulon: radial-gradient(circle, var(--hollin) 0 0.4rem, transparent calc(0.4rem + 1px));
+  background: var(--bulon) 0 0 / 2.5rem 2.5rem no-repeat, var(--bulon) 100% 0 / 2.5rem 2.5rem no-repeat,
+    var(--bulon) 0 100% / 2.5rem 2.5rem no-repeat, var(--bulon) 100% 100% / 2.5rem 2.5rem no-repeat, var(--acero);
+  color: var(--hollin); --foco: var(--hollin);
 }
 .placa canvas {
   position: absolute; inset: 0; width: 100%; height: 100%;
