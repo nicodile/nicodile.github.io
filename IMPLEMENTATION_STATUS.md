@@ -29,8 +29,7 @@ MIG/TIG/electrodo, acero inoxidable, vidrio, escalera caracol, "materiales de pr
 3. Fotos de portones y estructuras; repetir la de la reja (es una captura chica).
 4. Dominio propio (si quiere), redes, email.
 
-### Pendiente técnico
-- URL completa en `og:image` y canonical, para la vista previa al compartir el enlace.
+Si cambia el dominio, actualizar `canonical`, `og:url` y `og:image` en `index.html`.
 
 ### Próxima tarea
 Revisar el sitio publicado con el dueño y corregir los textos.
